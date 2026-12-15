@@ -59,7 +59,7 @@ a:hover{
     height: 180px;
     object-fit: cover;
 }
-@media screen and (max-widht:600px){
+@media screen and (max-widht: 600px){
     .conteneur-cartes{
         flex-direction: column;
         align-items: center;
@@ -71,7 +71,7 @@ a:hover{
     
 } 
 .carte{
-    transition: transform 0.3 ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .carte:hover{
     transform: scale(1.05);
@@ -308,7 +308,7 @@ a:hover{
 @media screen and (max-width: 600px) {
 
     .navbar {
-        flex-direction: column;
+        flex-direction: row;
         justify-content: space-between;
         align-items: center;
         flex-wrap: wrap;
@@ -331,8 +331,8 @@ a:hover{
     .navbar li {
         margin: 0;
     }
-     #menu-toogle{
-        display: none;
+     #menu-toggle{
+        display: block;
     }
 
 }
