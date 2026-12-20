@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Bienvenue à Bamako</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav class="navbar">
+        <h2>BAMAKO</h2>
+        <button id="menu-toggle">☰</button>
+
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="decouvrir.html">Découvrir</a></li>
+            <li><a href="monuments.html">Monuments</a></li>
+            <li><a href="hotels.html">Hôtels</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="activites.html">Activités</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- BANNIÈRE -->
+    <header class="hero">
+        <h1>Contactez-nous</h1>
+        <p>Nous sommes heureux de vous aider à découvrir Bamako.</p>
+    </header>
+
+
+    <!-- INTRODUCTION -->
+    <section class="contact-intro">
+        <h2>Restons en contact</h2>
+        <p>
+            Une question, une suggestion ou besoin d'informations
+            pour organiser votre séjour à Bamako ?
+            Écrivez-nous grâce au formulaire ci-dessous.
+        </p>
+    </section>
+
+
+    <!-- FORMULAIRE -->
+    <section class="contact-section">
+
+        <div class="contact-formulaire">
+
+            <h2>Envoyez-nous un message</h2>
+
+            <form id="formulaire">
+
+                <label for="nom">Votre nom</label>
+                <input type="text" id="nom" placeholder="Entrez votre nom" required>
+
+                <label for="email">Votre adresse email</label>
+                <input type="email" id="email" placeholder="exemple@email.com" required>
+
+                <label for="message">Votre message</label>
+                <textarea id="message" rows="6" placeholder="Écrivez votre message..." required></textarea>
+
+                <button type="submit">Envoyer le message</button>
+
+            </form>
+
+        </div>
+
+
+        <!-- INFORMATIONS -->
+        <div class="contact-informations">
+
+            <h2>Nos coordonnées</h2>
+
+            <div class="contact-info-carte">
+                <h3>📍 Localisation</h3>
+                <p>Bamako, Mali</p>
+            </div>
+
+            <div class="contact-info-carte">
+                <h3>🌍 Ville</h3>
+                <p>Bienvenue dans la capitale du Mali.</p>
+            </div>
+
+            <div class="contact-info-carte">
+                <h3>💬 WhatsApp</h3>
+                <p>Contactez-nous directement sur WhatsApp.</p> 
+                <a href="https://wa.me/22369838087" class="contact-bouton" target="_blank">
+                 Nous contacter sur WhatsApp
+                </a>
+                <a href="tel:+22369838087" class="contact-bouton">
+                📞 Appeler maintenant
+             </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CARTE -->
+    <section class="contact-carte">
+
+        <h2>Découvrez Bamako</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=Bamako,Mali&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+        <a href="https://www.google.com/maps/search/?api=1&query=Bamako+Mali"
+          target="_blank"
+          class="contact-bouton">
+       📍 Voir l'itinéraire
+      </a>
+      <div class="contact-info-carte">
+    <h3>🕒 Nos horaires de disponibilité</h3>
+    <p><strong>Lundi – Vendredi :</strong> 08h00 – 18h00</p>
+    <p><strong>Samedi :</strong> 09h00 – 16h00</p>
+    <p><strong>Dimanche :</strong> Fermé</p>
+    </div>
+
+    </section>
+
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>© 2026 Bienvenue à Bamako - Tous droits réservés.</p>
+        <p>Créé par Baha</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script> 
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

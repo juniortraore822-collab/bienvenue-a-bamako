@@ -1,0 +1,1185 @@
+h1{
+    color: red;
+    font-size: 35px;
+    text-transform: uppercase;
+    text-align: center;
+}
+h2 {
+    background-color: #036;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.histoire h2,
+.culture h2,
+.vie-quotidienne h2,
+.fleuve h2 {
+    background-color: transparent;
+    color: #036;
+    padding: 0;
+    border-radius: 0;
+}
+li{
+    color: blueviolet;
+}
+img{
+    width: 200px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: inline-block;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+body{
+    text-align: center;
+    background-color: burlywood;
+}
+p{
+    font-size: 18px;
+    color: gray;
+    line-height: 1.6;
+}
+a{
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover{
+    color: red;
+}
+.conteneur-cartes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.carte{
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    margin: 0px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+}
+.cart img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+@media screen and (max-widht: 600px){
+    .conteneur-cartes{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carte{
+        width: 90%;
+    }
+    
+} 
+.carte{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.carte:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px rgba(0 , 0 , 0, 0.3);
+}
+.navbar{
+    background-color: #14213d;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.navbar a:hover{
+    color: orange;
+}
+.hero {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("../images/accueil/img.jpg");
+    background-size: cover;
+    background-position: center;
+    background-position: no-repeat;
+    background-attachment: scroll;
+    min-height: 70vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px black;
+}
+
+.hero p {
+    color: white;
+    font-size: 18px;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 5px black;
+}
+
+.bouton-hero {
+    background-color: orange;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 17px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0 , 0 , 0, 0.3);
+}
+.bouton-hero :hover{
+    background-color: darkorange;
+    transform: translate(-4px);
+    box-shadow: 0 8px 18px rgba(0 , 0 , 0, 0.4);
+}
+.galerie {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.galerie h2 {
+    color: #14213d;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.photos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.photos img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.photo {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 300px;
+}
+
+.photo h3 {
+    text-align: center;
+    color: #14213d;
+    padding: 12px;
+    margin: 0;
+}
+
+.photo img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+.photo {
+    background-color: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+}
+
+.photo:hover img {
+    transform: scale(1.12);
+}
+.apropos {
+    padding: 50px 30px;
+    background-color: burlywood;
+}
+
+.apropos h2 {
+    text-align: center;
+    color: #14213d;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.apropos-contenu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.apropos-contenu img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.texte-apropos {
+    flex: 1;
+}
+
+.texte-apropos h3 {
+    color: #14213d;
+    font-size: 24px;
+}
+
+.texte-apropos p {
+    line-height: 1.8;
+    color: #444;
+}
+@media screen and (max-width: 600px) {
+
+    .apropos-contenu {
+        flex-direction: column;
+    }
+
+    .apropos-contenu img {
+        width: 100%;
+    }
+    
+    
+
+}
+/* FORMULAIRE DE CONTACT */
+
+#contact {
+    padding: 40px;
+    text-align: center;
+    background-color: #14213d;
+    color: white;
+}
+
+#formulaire {
+    max-width: 450px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formulaire input,
+#formulaire textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#formulaire textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#formulaire button {
+    padding: 12px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#formulaire button:hover {
+    background-color: darkorange;
+}
+#formulaire button {
+    transition: 0.3s;
+}
+
+#formulaire button:hover {
+    transform: scale(1.05);
+}
+#menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+/* VERSION MOBILE */
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 0;
+        gap: 15px;
+    }
+
+    .navbar ul.ouvert {
+        display: flex;
+    }
+
+    .navbar li {
+        margin: 0;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+}
+/* SECTION HISTOIRE */
+
+.histoire {
+    padding: 60px 8%;
+    background-color: white;
+}
+
+.histoire h2 {
+    text-align: center;
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.histoire-texte {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+    text-align: justify;
+}
+/* SECTION CULTURE */
+
+.culture {
+    padding: 60px 8%;
+    background-color: #f4f7fa;
+}
+
+.culture h2 {
+    text-align: center;
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.culture-contenu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.culture-carte {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 220px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.culture-carte:hover {
+    transform: translateY(-8px);
+}
+
+.culture-carte h3 {
+    color: #036;
+    margin-bottom: 15px;
+}
+
+.culture-carte p {
+    line-height: 1.7;
+}
+/* VIE QUOTIDIENNE */
+
+.vie-quotidienne {
+    padding: 60px 8%;
+    background-color: white;
+}
+
+.vie-quotidienne h2 {
+    text-align: center;
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.vie-quotidienne > p {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+.vie-images {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.vie-images div {
+    flex: 1;
+    min-width: 220px;
+    text-align: center;
+}
+
+.vie-images img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.vie-images img:hover {
+    transform: scale(1.04);
+}
+
+.vie-images h3 {
+    color: #036;
+    margin-top: 12px;
+}
+/* SECTION FLEUVE NIGER */
+
+.fleuve {
+    padding: 60px 8%;
+    background-color: #f4f7fa;
+}
+
+.fleuve h2 {
+    text-align: center;
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.fleuve-contenu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.fleuve-contenu img {
+    width: 50%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.fleuve-contenu p {
+    flex: 1;
+    line-height: 1.8;
+    font-size: 17px;
+}
+@media screen and (max-width: 600px) {
+
+    .fleuve-contenu {
+        flex-direction: column;
+    }
+
+    .fleuve-contenu img {
+        width: 100%;
+        height: 250px;
+    }
+
+}
+/* PAGE MONUMENTS */
+
+.monument-section {
+    padding: 60px 8%;
+    background-color: #f4f7fa;
+}
+
+.monument-section:nth-child(even) {
+    background-color: white;
+}
+
+.monument-section h2 {
+    text-align: center;
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 35px;
+    background: transparent;
+    padding: 0;
+}
+
+.monument-carte {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.monument-carte:hover {
+    transform: translateY(-5px);
+}
+
+.monument-carte img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.monument-description {
+    flex: 1;
+}
+
+.monument-description h3 {
+    color: #036;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.monument-description p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+/* MONUMENTS SUR MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .monument-carte {
+        flex-direction: column;
+    }
+
+    .monument-carte img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .monument-section {
+        padding: 40px 5%;
+    }
+
+    .monument-section h2 {
+        font-size: 25px;
+    }
+
+}
+/* PAGE HOTELS */
+
+.hotel-section {
+    padding: 60px 8%;
+    background-color: #f4f7fa;
+}
+
+.hotel-section h2 {
+    text-align: center;
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 40px;
+    background: transparent;
+    padding: 0;
+}
+
+.hotel-carte {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.hotel-carte h3 {
+    color: #036;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.hotel-images {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.hotel-images img {
+    width: 33.33%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.hotel-images img:hover {
+    transform: scale(1.03);
+}
+
+.hotel-carte p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.hotel-bouton {
+    display: inline-block;
+    background-color: #036;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.hotel-bouton:hover {
+    background-color: #00804a;
+}
+
+/* ADAPTATION MOBILE */
+@media screen and (max-width: 600px) {
+    .hotel-images {
+        flex-direction: column;
+    }
+
+    .hotel-images img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .hotel-section {
+        padding: 40px 5%;
+    }
+}
+/* =====================================
+   PAGE RESTAURANTS
+===================================== */
+
+.restaurant-intro {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.restaurant-intro h2,
+.restaurant-section h2,
+.specialites-section h2 {
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 25px;
+    background: transparent;
+    padding: 0;
+}
+
+.restaurant-intro p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* SECTION RESTAURANTS */
+
+.restaurant-section {
+    padding: 60px 8%;
+    background-color: #f4f7fa;
+}
+
+.restaurant-section > h2,
+.specialites-section > h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.restaurant-carte {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.restaurant-carte h3 {
+    color: #036;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.restaurant-images {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.restaurant-images img {
+    width: 33.33%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.restaurant-images img:hover {
+    transform: scale(1.03);
+}
+
+.restaurant-carte p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.restaurant-bouton {
+    display: inline-block;
+    background-color: #036;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.restaurant-bouton:hover {
+    background-color: #00804a;
+}
+
+/* SPÉCIALITÉS MALIENNES */
+
+.specialites-section {
+    padding: 60px 8%;
+    background-color: white;
+}
+
+.specialites-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.specialite-carte {
+    padding: 25px;
+    background-color: #f4f7fa;
+    border-left: 5px solid #00804a;
+    border-radius: 10px;
+}
+
+.specialite-carte h3 {
+    color: #036;
+    margin-bottom: 12px;
+}
+
+.specialite-carte p {
+    line-height: 1.7;
+}
+
+/* VERSION MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .restaurant-section,
+    .specialites-section {
+        padding: 40px 5%;
+    }
+
+    .restaurant-images {
+        flex-direction: column;
+    }
+
+    .restaurant-images img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .specialites-container {
+        grid-template-columns: 1fr;
+    }
+
+    .restaurant-intro {
+        padding: 40px 5%;
+    }
+
+}
+/* =====================================
+   PAGE ACTIVITÉS
+===================================== */
+
+.activite-intro {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.activite-intro h2,
+.activite-section > h2 {
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 25px;
+    background: transparent;
+    padding: 0;
+}
+
+.activite-intro p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.activite-section {
+    padding: 60px 8%;
+    background-color: #f4f7fa;
+}
+
+.activite-section > h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.activite-carte {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.activite-carte h3 {
+    color: #036;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.activite-images {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.activite-images img {
+    width: 33.33%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.activite-images img:hover {
+    transform: scale(1.03);
+}
+
+.activite-carte p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* VERSION MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .activite-section {
+        padding: 40px 5%;
+    }
+
+    .activite-intro {
+        padding: 40px 5%;
+    }
+
+    .activite-images {
+        flex-direction: column;
+    }
+
+    .activite-images img {
+        width: 100%;
+        height: 230px;
+    }
+
+}
+/* =====================================
+   PAGE GALERIE
+===================================== */
+
+.galerie-intro {
+    padding: 60px 10%;
+    text-align: center;
+    background: white;
+}
+
+.galerie-intro h2,
+.galerie-section h2 {
+    color: #036;
+    font-size: 32px;
+    margin-bottom: 25px;
+    background: transparent;
+    padding: 0;
+}
+
+.galerie-intro p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.galerie-section {
+    padding: 60px 8%;
+    background: #f4f7fa;
+}
+
+.galerie-section:nth-of-type(even) {
+    background: white;
+}
+
+.galerie-section h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.galerie-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galerie-container img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.galerie-container img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* VERSION MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .galerie-section {
+        padding: 40px 5%;
+    }
+
+    .galerie-intro {
+        padding: 40px 5%;
+    }
+
+    .galerie-container {
+        grid-template-columns: 1fr;
+    }
+
+    .galerie-container img {
+        height: 230px;
+    }
+
+}
+/* =====================================
+   PAGE CONTACT
+===================================== */
+
+.contact-intro {
+    padding: 60px 10%;
+    text-align: center;
+    background: white;
+}
+
+.contact-intro h2,
+.contact-formulaire h2,
+.contact-informations h2,
+.contact-carte h2 {
+    color: #036;
+    font-size: 30px;
+    margin-bottom: 25px;
+    background: transparent;
+    padding: 0;
+}
+
+.contact-intro p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* SECTION PRINCIPALE */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+    padding: 60px 8%;
+    background: #f4f7fa;
+}
+
+.contact-formulaire,
+.contact-informations {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* FORMULAIRE */
+
+.contact-formulaire form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-formulaire label {
+    color: #036;
+    font-weight: bold;
+}
+
+.contact-formulaire input,
+.contact-formulaire textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.contact-formulaire input:focus,
+.contact-formulaire textarea:focus {
+    outline: none;
+    border-color: #00804a;
+}
+
+.contact-formulaire button {
+    background: #036;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-formulaire button:hover {
+    background: #00804a;
+}
+
+/* INFORMATIONS */
+
+.contact-info-carte {
+    padding: 20px;
+    margin-bottom: 18px;
+    background: #f4f7fa;
+    border-left: 5px solid #00804a;
+    border-radius: 10px;
+}
+
+.contact-info-carte h3 {
+    color: #036;
+    margin-bottom: 10px;
+}
+
+.contact-info-carte p {
+    line-height: 1.7;
+}
+
+.contact-bouton {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    background: #00804a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.contact-bouton:hover {
+    background: #036;
+}
+
+/* CARTE GOOGLE MAPS */
+
+.contact-carte {
+    padding: 60px 8%;
+    text-align: center;
+    background: white;
+}
+
+.contact-carte iframe {
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+/* VERSION MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 40px 5%;
+    }
+
+    .contact-formulaire,
+    .contact-informations {
+        padding: 20px;
+    }
+
+    .contact-intro,
+    .contact-carte {
+        padding: 40px 5%;
+    }
+
+}
