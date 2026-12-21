@@ -1,11 +1,17 @@
-
 // ======================================
-// 1. CONFIGURATION EMAILJS
+// 1. MENU MOBILE
 // ======================================
 
-emailjs.init({
-    publicKey: "epibKNZLnCH9icWDF"
-});
+const menuToggle = document.getElementById("menu-toggle");
+const navbarMenu = document.querySelector(".navbar ul");
+
+if (menuToggle && navbarMenu) {
+
+    menuToggle.addEventListener("click", function() {
+        navbarMenu.classList.toggle("ouvert");
+    });
+
+}
 
 
 // ======================================
@@ -24,23 +30,33 @@ if (formulaire) {
         const email = document.getElementById("email").value.trim();
         const message = document.getElementById("message").value.trim();
 
-        const emailvalide = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-
         if (nom === "" || email === "" || message === "") {
             alert("Veuillez remplir tous les champs.");
             return;
         }
 
-        if (!emailvalide) {
+        const emailValide = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        if (!emailValide) {
             alert("Veuillez saisir une adresse email valide.");
             return;
         }
 
+        if (typeof emailjs === "undefined") {
+            alert("Le service d'envoi est momentanément indisponible.");
+            return;
+        }
+
         const bouton = formulaire.querySelector("button");
+
         bouton.disabled = true;
         bouton.textContent = "Envoi en cours...";
 
         try {
+
+            emailjs.init({
+                publicKey: "epibKNZLnCH9icWDF"
+            });
 
             await emailjs.send(
                 "service_gjgs7b5",
@@ -72,25 +88,3 @@ if (formulaire) {
     });
 
 }
-
-
-// ======================================
-// 3. MENU MOBILE
-// ======================================
-
-document.addEventListener("DOMContentLoaded", function() {
-
-    const menuToggle = document.getElementById("menu-toggle");
-    const navbarMenu = document.querySelector(".navbar ul");
-
-    if (menuToggle && navbarMenu) {
-
-        menuToggle.addEventListener("click", function() {
-
-            navbarMenu.classList.toggle("ouvert");
-
-        });
-
-    }
-
-});
